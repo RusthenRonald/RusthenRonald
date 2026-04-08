@@ -9,7 +9,7 @@
 </p>
 
 ## 📌 About Me
-- Sou um estudante de programação, atualmente focado na área de front-end, pela qual sou apaixonado. Possuo conhecimento em HTML, CSS, JavaScript , Reacts.Js, Liquid , Shopify , Tailwind , ShadcnUI e ferramentas de design como Figma e Gimp ; Além de experiência com a parte de back end com MongoDb, Python e FastApi. Atualmente, estou cursando o 5º e último período do curso de Análise e Desenvolvimento de Sistemas, desenvolvendo habilidades tanto técnicas quanto criativas. Tenho nível de inglês intermediário/Avançado, o que me permite acessar materiais e colaborar em projetos internacionais com facilidade.
+- Sou um estudante apaixonado por programação. Possuo conhecimento em HTML, CSS, JavaScript , Reacts.Js, Liquid , Shopify , Tailwind , ShadcnUI e ferramentas de design como Figma e Gimp ; Além de experiência com a parte de back end com MongoDb, Python e FastApi. Atualmente, estou cursando o 5º e último período do curso de Análise e Desenvolvimento de Sistemas, desenvolvendo habilidades tanto técnicas quanto criativas. Tenho nível de inglês intermediário/Avançado, o que me permite acessar materiais e colaborar em projetos internacionais com facilidade.
 
 
 ## 🧠 My Focus Areas
@@ -30,10 +30,14 @@
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
-<p align="left"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /></p>
+<p align="left"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="TypeScript" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" />
+    <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/fastapi/fastapi-original.svg" alt="FastAPI" width="48" height="48" style="margin: 4px;" />
+</p>
 
 > ## Frontend
-<p align="left"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /></p>
+<p align="left"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" />
+<img src="https://cdn.shopify.com/assets/images/logos/shopify-bag.png" alt="Liquid (Shopify)" width="48" height="48" style="margin: 4px;" />
+</p>
 
 > ## Database
 <p align="left"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /></p>
