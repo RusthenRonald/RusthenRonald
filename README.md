@@ -9,7 +9,7 @@
 </p>
 
 ## 📌 About Me
-- Sou um estudante apaixonado por programação. Possuo conhecimento em HTML, CSS, JavaScript , Reacts.Js, Liquid , Shopify , Tailwind , ShadcnUI e ferramentas de design como Figma e Gimp ; Além de experiência com a parte de back end com MongoDb, Python e FastApi. Atualmente, estou cursando o 5º e último período do curso de Análise e Desenvolvimento de Sistemas, desenvolvendo habilidades tanto técnicas quanto criativas. Tenho nível de inglês intermediário/Avançado, o que me permite acessar materiais e colaborar em projetos internacionais com facilidade.
+- Sou um estudante apaixonado por programação. Possuo conhecimento em HTML, CSS, JavaScript , Typescript, Reacts.Js, Liquid , Shopify , Tailwind , ShadcnUI e ferramentas de design como Figma e Gimp ; Além de experiência com a parte de back end com MongoDb, Python e FastApi. Atualmente, estou cursando o 5º e último período do curso de Análise e Desenvolvimento de Sistemas, desenvolvendo habilidades tanto técnicas quanto criativas. Tenho nível de inglês intermediário/Avançado, o que me permite acessar materiais e colaborar em projetos internacionais com facilidade.
 
 
 ## 🧠 My Focus Areas
