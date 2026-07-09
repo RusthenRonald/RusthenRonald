@@ -8,7 +8,7 @@
 </p>
 
 ## 📌 About Me
-- I'm a 19-year-old Full Stack Developer with a strong passion for Frontend. I hold a degree in Systems Analysis and Development, having just completed the final semester of the course. I work with HTML, CSS, JavaScript, TypeScript, React, Python, FastAPI, Tailwind, Liquid, Sql , Shopify, and ShadcnUI, along with design tools like Figma and Gimp — React and TypeScript are the technologies I use daily and know best. I spent 6 months as a Trainee Systems Programmer at SergipeTec, where I helped build, from the ground up, a fraud and anomaly detection system for bank transactions for Banese. I currently work as a remote Full Stack Developer (1 year and counting) under a PJ contract at Ajulabs, where I've delivered projects for two international clients, Ryde US and Ananda Health, working daily with overseas teams. My English is intermediate/advanced (B1-B2), which lets me read technical documentation, follow meetings, and collaborate smoothly on international projects.
+- I'm a 19-year-old Full Stack Developer with a strong passion for Frontend. I hold a degree in Systems Analysis and Development, having just completed the final semester of the course. I work with HTML, CSS, JavaScript, TypeScript, React, Python, FastAPI, Tailwind, Liquid, MongoDB, Shopify, and ShadcnUI, along with design tools like Figma and Gimp — React and TypeScript are the technologies I use daily and know best. I spent 6 months as a Trainee Systems Programmer at SergipeTec, where I helped build, from the ground up, a fraud and anomaly detection system for bank transactions for Banese. I currently work as a remote Full Stack Developer (1 year and counting) under a PJ contract at Ajulabs, where I've delivered projects for two international clients, Ryde US and Ananda Health, working daily with overseas teams. My English is intermediate/advanced (B1-B2), which lets me read technical documentation, follow meetings, and collaborate smoothly on international projects.
 
 ## 🧠 My Focus Areas
 - Full Stack Development
@@ -21,7 +21,7 @@
   <a href="https://github.com/RusthenRonald">
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=RusthenRonald&cache_seconds=7200&layout=compact&theme=radical&border_radius=10" alt="RusthenRonald's GitHub Stats" />
   </a>
-  <img src="https://streak-stats.demolab.com/?user=RusthenRonald&theme=radical&hide_border=true&cache_seconds=86400" alt="RusthenRonald's GitHub Streak" width="49%" />
+  <img src="https://github-readme-streak-stats-eight.vercel.app/?user=RusthenRonald&theme=radical&hide_border=true&cache_seconds=86400" alt="RusthenRonald's GitHub Streak" width="49%" />
 </p>
 
 
