@@ -1,4 +1,3 @@
-
 <h1 align="left">Hey <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" height="30px" width="30px"> I'm Rusthen Ronald</h1>
 <h3 align="left">Software Developer</h3>
 
@@ -9,8 +8,7 @@
 </p>
 
 ## 📌 About Me
-- Sou um estudante apaixonado por programação. Possuo conhecimento em HTML, CSS, JavaScript , Typescript, Reacts.Js, Liquid , Shopify , Tailwind , ShadcnUI e ferramentas de design como Figma e Gimp ; Além de experiência com a parte de back end com MongoDb, Python e FastApi. Atualmente, estou cursando o 5º e último período do curso de Análise e Desenvolvimento de Sistemas, desenvolvendo habilidades tanto técnicas quanto criativas. Tenho nível de inglês intermediário/Avançado, o que me permite acessar materiais e colaborar em projetos internacionais com facilidade.
-
+- I'm a 19-year-old Full Stack Developer with a strong passion for Frontend. I hold a degree in Systems Analysis and Development, having just completed the final semester of the course. I work with HTML, CSS, JavaScript, TypeScript, React, Python, FastAPI, Tailwind, Liquid, Sql , Shopify, and ShadcnUI, along with design tools like Figma and Gimp — React and TypeScript are the technologies I use daily and know best. I spent 6 months as a Trainee Systems Programmer at SergipeTec, where I helped build, from the ground up, a fraud and anomaly detection system for bank transactions for Banese. I currently work as a remote Full Stack Developer (1 year and counting) under a PJ contract at Ajulabs, where I've delivered projects for two international clients, Ryde US and Ananda Health, working daily with overseas teams. My English is intermediate/advanced (B1-B2), which lets me read technical documentation, follow meetings, and collaborate smoothly on international projects.
 
 ## 🧠 My Focus Areas
 - Full Stack Development
@@ -62,4 +60,3 @@
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
   <img alt="github-snake" src="https://raw.githubusercontent.com/tobiasmeyhoefer/tobiasmeyhoefer/output/github-snake.svg" />
 </picture>
-
