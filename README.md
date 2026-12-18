@@ -9,9 +9,26 @@
 
 ## 📌 About Me
 
-I'm a 20-year-old Full Stack Developer with a strong passion for Frontend development. I hold a degree in Systems Analysis and Development and have been working professionally as a developer for over a year. My strongest technologies are React and TypeScript, which I use daily, along with HTML, CSS, JavaScript, Python, FastAPI, Tailwind CSS, Liquid, MongoDB, Shopify, and ShadcnUI. I also have experience with design tools such as Figma and GIMP. During my 6 months as a Trainee Systems Programmer, I helped build a fraud and anomaly detection system for bank transactions from the ground up. This experience gave me the opportunity to work with Machine Learning, APIs, databases, and web development.
-Currently, I work remotely as a Full Stack Developer, contributing to projects for international clients and collaborating daily with teams from different countries. Working in this environment has helped me strengthen both my technical skills and my communication. My English is at an intermediate-to-advanced level (B1-B2), allowing me to read technical documentation, participate in meetings, and collaborate effectively with international teams.
+I'm a Full Stack Developer from Sergipe, Brazil. I got into this out of
+curiosity about what happens behind the screen, and that curiosity
+turned into a career.
 
+My first real project was building a fraud and anomaly detection system
+for bank transactions from scratch, as a trainee. It was the kind of
+first job that teaches you everything at once, from the models and the
+APIs to the interface that ties it all together. The bank it was built
+for was Banese, and today I'm on their back-end team. I never planned
+it that way, but I'm glad it worked out like that.
+
+I also work remotely with international teams, which has stretched my
+communication as much as my code. My English is at a B1-B2 level, so I
+can read documentation, take part in meetings and work with people in
+other countries day to day.
+
+I hold a degree in Systems Analysis and Development, and right now I'm
+taking two postgraduate programs, one in Artificial Intelligence and one
+in Data Science. They're a way of going deeper into the data side that
+my first project opened up for me.
 
 
 ## 🧠 My Focus Areas
