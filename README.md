@@ -13,12 +13,13 @@ I'm a Full Stack Developer from Sergipe, Brazil. I got into this out of
 curiosity about what happens behind the screen, and that curiosity
 turned into a career.
 
-My first real project was building a fraud and anomaly detection system
-for bank transactions from scratch, as a trainee. It was the kind of
-first job that teaches you everything at once, from the models and the
-APIs to the interface that ties it all together. The bank it was built
-for was Banese, and today I'm on their back-end team. I never planned
-it that way, but I'm glad it worked out like that.
+As a trainee, I took part in building a fraud and anomaly detection
+system for bank transactions, put together from scratch. It was the
+kind of first job that teaches you everything at once, from the models
+and the APIs to the interface that ties it all together. The bank it
+was built for was Banese, the state-owned bank of Sergipe, and today
+I'm on their back-end team. I never planned it that way, but I'm glad
+it worked out like that.
 
 I also work remotely with international teams, which has stretched my
 communication as much as my code. My English is at a B1-B2 level, so I
@@ -28,7 +29,7 @@ other countries day to day.
 I hold a degree in Systems Analysis and Development, and right now I'm
 taking two postgraduate programs, one in Artificial Intelligence and one
 in Data Science. They're a way of going deeper into the data side that
-my first project opened up for me.
+first project opened up for me.
 
 
 ## 🧠 My Focus Areas
